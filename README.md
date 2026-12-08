@@ -28,7 +28,7 @@ argument-hint: "[optional args]"
 Instructions...
 ```
 
-Keep skills one level deep. Claude Code only finds `<skills dir>/<name>/SKILL.md`, not nested folders. Don't run a Markdown formatter over `SKILL.md` files: it can turn the frontmatter into headings and strip `<placeholder>` text.
+Keep skills one level deep. Claude Code only finds `<skills dir>/<name>/SKILL.md`, not nested folders.
 
 ## Install
 
