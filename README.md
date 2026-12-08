@@ -54,4 +54,4 @@ After installing, run `/reload-skills` in Claude Code (or start a new session) t
 
 | Skill | What it does |
 |-------|--------------|
-| [`coordinate`](coordinate/SKILL.md) | Turns a T3 Code thread into a coordinator that launches top-level threads with `delegate <request>` and collects their reports when you ask. |
+| [`coordinate`](coordinate/SKILL.md) | Turns a T3 Code thread into a coordinator that launches top-level threads with `delegate <request>` and collects their reports when you ask. In a launched thread, `delegate to a sibling: <request>` starts another thread that reports to the same coordinator. |

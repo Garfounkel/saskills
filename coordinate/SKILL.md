@@ -40,6 +40,7 @@ Send it with t3_thread_send to thread <COORDINATOR_ID>, mode "queue", in this fo
   DECISIONS: <decisions the coordinator must know>
   OPEN: <questions or blockers>
 If you become a coordinator yourself (/coordinate), keep this duty, and roll up your own threads' results into this report.
+If the user asks you to "delegate to a sibling", launch a new top-level thread (t3_thread_launch, not delegate_task) with a brief that stands on its own and includes this same Reporting block, so it reports to the same coordinator as you.
 ```
 
 ## Incoming reports
