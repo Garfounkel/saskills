@@ -41,6 +41,7 @@ Keep skills one level deep. Claude Code only finds `<skills dir>/<name>/SKILL.md
 ```bash
 ./install                 # link every skill into all tools
 ./install claude          # Claude Code only
+| [`council`](council/SKILL.md) | Run `council` from the coder thread that authored the MR to have Opus and Astra review it in parallel. Use `council 9` to target at least 9/10 from both reviewers. |
 ./install --list          # show where each skill is linked
 ./install --uninstall     # remove the links this script created
 ```
