@@ -1,6 +1,6 @@
 ---
 name: renew-netbird
-description: Extend active NetBird VPN session.
+description: Use when the user ask to renew or extend his NetBird VPN session.
 ---
 
 # Renew NetBird

@@ -1,6 +1,6 @@
 ---
 name: independant-review
-description: Use only when the user runs /independant-review in a T3 Code coding thread. Start one independent review with a different model family one effort level higher.
+description: Use when the user runs /independant-review in a T3 Code coding thread.
 ---
 
 # Independent review

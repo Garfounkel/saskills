@@ -1,6 +1,6 @@
 ---
 name: coordinate
-description: Turn the current T3 Code thread into a coordinator that hands work off to top-level threads, which report back only when the user says so. Use when the user runs /coordinate, optionally followed by "delegate <request>" items.
+description: Use when the user runs /coordinate, optionally followed by "delegate <request>" items.
 argument-hint: "[delegate <request>, delegate <request>, ...]"
 ---
 
