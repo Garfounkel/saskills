@@ -10,7 +10,13 @@ Each skill is a folder at the top level holding a `SKILL.md`:
 saskills/
 ├── install          # symlinks the skills into each tool
 ├── README.md
-└── coordinate/
+├── coordinate/
+│   └── SKILL.md
+├── explain-like-I-am-5/
+│   └── SKILL.md
+├── independant-review/
+│   └── SKILL.md
+└── renew-netbird/
     └── SKILL.md
 ```
 
@@ -57,3 +63,4 @@ After installing, run `/reload-skills` in Claude Code (or start a new session) t
 | [`coordinate`](coordinate/SKILL.md) | Turns a T3 Code thread into a coordinator that launches top-level threads with `delegate <request>` and collects their reports when you ask. In a launched thread, `delegate to a sibling: <request>` starts another thread that reports to the same coordinator. |
 | [`explain-like-I-am-5`](explain-like-I-am-5/SKILL.md) | Use `/explain-like-I-am-5` to explain the current topic in words a five-year-old can understand. |
 | [`independant-review`](independant-review/SKILL.md) | Starts a T3 review with a different model family one effort level higher and notifies the coding thread when done. |
+| [`renew-netbird`](renew-netbird/SKILL.md) | Say “Renew NetBird” to extend an active VPN session without disconnecting. Open the link with the device code prefilled, approve sign-in on your phone, and the agent verifies the new expiry. |
