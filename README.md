@@ -42,6 +42,7 @@ After installing, start a new session to pick up changes.
 |-------|--------------|
 | [`coordinate`](coordinate/SKILL.md) | Turns a T3 Code thread into a coordinator that launches top-level threads with `delegate <request>` and collects their reports when you ask. In a launched thread, `delegate to a sibling: <request>` starts another thread that reports to the same coordinator. |
 | [`council`](council/SKILL.md) | Run `council` from the coder thread that authored the MR to have Opus and Astra review it in parallel. Use `council 9` to target at least 9/10 from both reviewers. |
+| [`daily-recap`](daily-recap/SKILL.md) | Say “daily recap” for today or “daily recap last Friday” for a specific day. Get a short team update from your T3 Code threads with what changed, why it matters, and what's still pending. |
 | [`explain-like-I-am-5`](explain-like-I-am-5/SKILL.md) | Use `/explain-like-I-am-5` to explain the current topic in words a five-year-old can understand. |
 | [`independant-review`](independant-review/SKILL.md) | Starts a T3 review with a different model family one effort level higher and notifies the coding thread when done. |
 | [`renew-netbird`](renew-netbird/SKILL.md) | Say “Renew NetBird” to extend an active VPN session without disconnecting. Open the link with the device code prefilled, approve sign-in on your phone, and the agent verifies the new expiry. |
